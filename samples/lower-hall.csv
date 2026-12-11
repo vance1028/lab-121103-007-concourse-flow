@@ -1,0 +1,8 @@
+scenario,first,last,initial_B,capacity,clearance,configuration
+normal,0,1.4,0.003,0.015,0.006,base
+normal,1.4,2.7,0,0.015,0.008,base
+normal,2.7,3.2,0,0.015,0.01,base
+boundary,0,1.4,0.003,0.006,0.006,door-change
+boundary,1.4,2.35,0,0.006,0,door-change
+boundary,2.35,2.7,0,0.006,0.008,door-change
+boundary,2.7,3.2,0,0.006,0.018,door-change

@@ -1,0 +1,6 @@
+scenario,id,cohort,gate,t_start,t_end,lower,upper,revision,arrival,configuration,reroute
+normal,G1,A,upper,0,2.7,0.0027,0.007,1,2.72,base,0.62
+normal,G2,B,lower,1.8,2.7,0.0045,0.014,1,2.72,base,0.62
+boundary,G1,A,upper,0,2.7,0.0027,0.007,1,2.72,door-change,0.98
+boundary,G2,B,lower,1.8,2.7,0.0027,0.008,1,2.72,door-change,0.98
+boundary,G2,B,lower,1.8,2.7,0.0054,0.0072,2,2.80,door-change,0.98

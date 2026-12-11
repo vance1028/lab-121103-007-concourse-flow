@@ -1,0 +1,4 @@
+kind,cohort,x,y,time,lower,upper,qualifier
+entry_upper_share,first,0,0.50,0.35,0.43,0.60,interval
+entry_upper_share,second,0,0.50,0.85,0.45,0.60,interval
+request,second,1,0.22,2.70,0.0065,0.0065,deadline

@@ -1,0 +1,13 @@
+scenario,arrival,action,id,cohort,count,physical_start,physical_end,revision
+normal,0,protect,A1,first,0.0027,0,2.7,1
+normal,1.05,deliver,F1,first,0,0.539,0.541,1
+normal,1.20,deliver,F2,second,0,1.175,1.185,1
+normal,1.41,register,B1,second,0.0065,0,2.7,1
+boundary,0,protect,A1,first,0.0027,0,2.7,1
+boundary,1.05,deliver,F1,first,0,0.539,0.541,1
+boundary,1.41,register,B1,second,0.0042,0,2.7,1
+boundary,1.43,register,B2,second,0.0012,0,2.7,1
+boundary,1.45,deadline,B2,second,0.0012,0,2.7,1
+boundary,1.46,deliver,F1,first,0,0.539,0.541,2
+boundary,1.50,deliver,F1,first,0,0.539,0.541,2
+boundary,2.82,register,B3,second,0.0009,2.82,3.2,1
